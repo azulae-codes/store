@@ -1,3 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+:root {
+  --light: #f2d7eeff;
+  --pale: #d3bcc0ff;
+  --main: #a5668bff;
+  --dark: #69306dff;
+  --deep: #0e103dff;
+}
+
+* {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
 .site-navigation {
-  position: sticky;
+  position: fixed;
+  background-image: url(https://media.desenio.com/site_images/685d89c48b7ca77dcb8ae985_1332843597_18839-8.jpg);
+  padding-left: 40px;
+  width: 100%;
+}
+
+.hero {
+  background-image: url(https://i.icanvas.com/ic3/hero-image/classic-fine-art-300.jpg?fit=crop&width=1440&height=810);
+  background-size: cover;
+  height: 500px;
+  width: auto;
+}
+
+.hero-text {
+  color: white;
+  text-align: center;
+  display: block;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.hero-text h1 {
+  padding-top: 150px;
+  font-size: clamp(2.5rem, 12vw, 8rem);
+  margin: 0;
+}
+
+.center-text {
+  justify-content: center;
+  margin-top: 300px;
+  margin-bottom: 300px;
+  align-items: center;
+  display: flex;
+}
+
+.center-text-p {
+  font-size: 20px;
+  text-align: center;
+  height: auto;
+  width: 800px;
+  box-sizing: border-box;
 }
